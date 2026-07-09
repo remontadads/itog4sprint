@@ -15,7 +15,6 @@ const (
 
 func parseTraining(data string) (int, string, time.Duration, error) {
 	// TODO: реализовать функцию
-	func parseTraining(data string) (int, string, time.Duration, error) {
 	// Разделяем строку на части
 	parts := strings.Split(data, ",")
 	
@@ -67,7 +66,7 @@ func meanSpeed(steps int, height float64, duration time.Duration) float64 {
 	// Вычисляем и возвращаем среднюю скорость
 	return dist / durationHours
 }
-}
+
 
 func TrainingInfo(data string, weight, height float64) (string, error) {
 	// TODO: реализовать функцию
