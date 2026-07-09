@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Yandex-Practicum/go1fl-4-sprint-final/spentcalories"
+	"github.com/remontadads/tracker/internal/spentcalories"
 )
 
 const (
