@@ -7,18 +7,16 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Yandex-Practicum/tracker/internal/spentcalories"
+	"github.com/Yandex-Practicum/go1fl-4-sprint-final/spentcalories"
 )
 
 const (
-	// Длина одного шага в метрах
-	stepLength = 0.65
-	// Количество метров в одном километре
-	mInKm = 1000
+	stepLength = 0.75 // длина шага в метрах
+	mInKm      = 1000.0
 )
 
+// parsePackage парсит строку с данными о прогулке
 func parsePackage(data string) (int, time.Duration, error) {
-	// TODO: реализовать функцию
 	// Разделяем строку на части
 	parts := strings.Split(data, ",")
 
@@ -47,8 +45,8 @@ func parsePackage(data string) (int, time.Duration, error) {
 	return steps, duration, nil
 }
 
+// DayActionInfo возвращает информацию о прогулке
 func DayActionInfo(data string, weight, height float64) string {
-	// TODO: реализовать функцию
 	// Получаем данные о шагах и продолжительности
 	steps, duration, err := parsePackage(data)
 	if err != nil {
